@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khám Phá Nhật Bản</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:Segoe UI,sans-serif;
+}
+
+body{
+background:#07111d;
+color:white;
+line-height:1.8;
+}
+
+header{
+
+height:100vh;
+background:url("mở đầu.jpg") center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+position:relative;
+
+}
+
+header::after{
+content:"";
+position:absolute;
+top:0;
+left:0;
+right:0;
+bottom:0;
+background:rgba(0,0,0,.55);
+}
+
+.hero{
+position:relative;
+z-index:2;
+}
+
+.hero h1{
+font-size:65px;
+color:#00eaff;
+text-shadow:0 0 20px cyan;
+}
+
+.hero p{
+font-size:25px;
+margin-top:20px;
+}
+
+nav{
+position:sticky;
+top:0;
+background:#021420ee;
+backdrop-filter:blur(10px);
+display:flex;
+justify-content:center;
+z-index:999;
+}
+
+nav a{
+
+color:white;
+padding:18px 20px;
+text-decoration:none;
+transition:.4s;
+
+}
+
+nav a:hover{
+
+background:#00c3ff;
+color:black;
+
+}
+
+section{
+
+padding:70px 10%;
+border-bottom:1px solid rgba(255,255,255,.15);
+
+}
+
+h2{
+
+font-size:38px;
+color:#00eaff;
+margin-bottom:25px;
+
+}
+
+.grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+margin-top:30px;
+
+}
+
+.card{
+
+background:#0d1d30;
+border-radius:18px;
+overflow:hidden;
+box-shadow:0 0 18px rgba(0,255,255,.25);
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+box-shadow:0 0 30px cyan;
+
+}
+
+.card img{
+
+width:100%;
+height:240px;
+object-fit:cover;
+
+}
+
+.card p{
+
+padding:20px;
+
+}
+
+footer{
+
+background:black;
+text-align:center;
+padding:30px;
+
+}
+
+button{
+
+padding:15px 30px;
+background:#00eaff;
+border:none;
+border-radius:30px;
+font-size:18px;
+cursor:pointer;
+margin-top:25px;
+
+}
+
+button:hover{
+
+background:white;
+
+}
+
+/* popup */
+
+.popup{
+
+display:none;
+position:fixed;
+top:0;
+left:0;
+right:0;
+bottom:0;
+background:rgba(0,0,0,.75);
+justify-content:center;
+align-items:center;
+z-index:1000;
+
+}
+
+.popup-content{
+
+background:#0d2036;
+padding:40px;
+width:80%;
+max-width:600px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 0 30px cyan;
+
+}
+
+.close{
+
+float:right;
+font-size:30px;
+cursor:pointer;
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="hero">
+
+<h1>NHẬT BẢN</h1>
+
+<p>Đất nước Mặt Trời Mọc</p>
+
+<button onclick="openPopup()">Giới thiệu</button>
+
+</div>
+
+</header>
+
+<nav>
+
+<a href="#tongquan">Tổng quan</a>
+<a href="#lichsu">Lịch sử</a>
+<a href="#vanhoa">Văn hóa</a>
+<a href="#kinhte">Kinh tế</a>
+<a href="#dulich">Du lịch</a>
+<a href="#amthuc">Ẩm thực</a>
+<a href="#thamkhao">Tham khảo</a>
+
+</nav>
+
+<section id="tongquan">
+
+<h2>I. Tổng quan chung</h2>
+
+<p>
+
+<b>Tên gọi chính thức:</b> Nhà nước Nhật Bản<br>
+
+<b>Vị trí địa lý:</b> Đông Á, quần đảo Thái Bình Dương<br>
+
+<b>Thủ đô:</b> Tokyo<br>
+
+<b>Ngôn ngữ:</b> Tiếng Nhật<br>
+
+<b>Tiền tệ:</b> Yên Nhật (JPY)<br>
+
+<b>Diện tích:</b> khoảng 377.975 km²<br>
+
+<b>Dân số:</b> khoảng 124 triệu người.<br>
+
+<b>Khí hậu:</b> Ôn đới, bốn mùa rõ rệt.
+
+</p>
+
+<div class="grid">
+
+<div class="card">
+
+<img src="cờ.jpg">
+
+<p>Quốc kỳ Nhật Bản với hình tròn đỏ tượng trưng cho Mặt Trời.</p>
+
+</div>
+
+<div class="card">
+
+<img src="bản đồ.jpg">
+
+<p>Nhật Bản gồm 4 đảo lớn và hàng nghìn đảo nhỏ.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="lichsu">
+
+<h2>II. Lịch sử và chính trị</h2>
+
+<p>
+
+Nhật Bản phát triển từ thời cổ đại, trải qua thời kỳ Samurai, Minh Trị Duy Tân và trở thành cường quốc hiện đại.
+
+<br><br>
+
+Hình thức chính quyền: Quân chủ lập hiến.
+
+<br>
+
+Có Hoàng gia, Quốc hội và Chính phủ.
+
+<br>
+
+Là thành viên tích cực của nhiều tổ chức quốc tế.
+
+</p>
+
+<div class="grid">
+
+<div class="card">
+
+<img src="tạo.jpg">
+
+<p>Lịch sử hình thành và phát triển của Nhật Bản.</p>
+
+</div>
+
+<div class="card">
+
+<img src="tiền.jpg">
+
+<p>Đồng Yên Nhật là một trong các đồng tiền mạnh trên thế giới.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="vanhoa">
+
+<h2>III. Văn hóa và đời sống</h2>
+
+<p>
+
+Trang phục truyền thống: Kimono, Yukata.<br>
+
+Nghệ thuật: Trà đạo, thư pháp, cắm hoa, võ thuật.<br>
+
+Lễ hội nổi tiếng: Hoa anh đào, lễ mùa hè, lễ mùa thu.<br>
+
+Tôn giáo: Thần đạo và Phật giáo.<br>
+
+Văn hóa hiện đại: Anime, Manga, âm nhạc và điện ảnh.
+
+</p>
+
+<div class="grid">
+
+<div class="card">
+
+<img src="trang phục.jpg">
+
+<p>Kimono là biểu tượng văn hóa truyền thống Nhật Bản.</p>
+
+</div>
+
+<div class="card">
+
+<img src="hội.jpg">
+
+<p>Lễ hội truyền thống mang đậm bản sắc dân tộc.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="kinhte">
+
+<h2>IV. Kinh tế và công nghệ</h2>
+
+<p>
+
+• Một trong những nền kinh tế lớn nhất thế giới.<br>
+
+• Thế mạnh về công nghiệp chế tạo, ô tô, điện tử, robot.<br>
+
+• Thành tựu nổi bật trong giao thông hiện đại, nghiên cứu không gian và y tế.<br>
+
+• Đời sống người dân có chất lượng cao.
+
+</p>
+
+</section>
+
+<section id="dulich">
+
+<h2>V. Du lịch và địa lý</h2>
+
+<p>
+
+Các thành phố nổi tiếng:
+
+Tokyo, Kyoto, Osaka, Nagoya, Hokkaido, Okinawa.
+
+<br><br>
+
+Địa điểm nổi bật:
+
+Núi Phú Sĩ, đền chùa cổ, công viên quốc gia, suối nước nóng, mùa hoa anh đào.
+
+</p>
+
+<div class="grid">
+
+<div class="card">
+
+<img src="cảnh.jpg">
+
+<p>Thiên nhiên Nhật Bản nổi tiếng với vẻ đẹp bốn mùa.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="amthuc">
+
+<h2>VI. Ẩm thực</h2>
+
+<p>
+
+Ẩm thực Nhật nổi tiếng với sự tinh tế, cân bằng dinh dưỡng và cách trình bày đẹp mắt.
+
+<br><br>
+
+Món ăn tiêu biểu:
+
+Sushi, Sashimi, Ramen, Tempura, Udon, Miso.
+
+</p>
+
+<div class="grid">
+
+<div class="card">
+
+<img src="cơm.jpg">
+
+<p>Cơm là món ăn chính trong bữa ăn Nhật.</p>
+
+</div>
+
+<div class="card">
+
+<img src="ramen.jpg">
+
+<p>Ramen nổi tiếng trên toàn thế giới.</p>
+
+</div>
+
+<div class="card">
+
+<img src="sushi.jpg">
+
+<p>Sushi là biểu tượng của nền ẩm thực Nhật Bản.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="thamkhao">
+
+<h2>VII. Thông tin tham khảo thêm</h2>
+
+<ul>
+
+<li>Dân số khoảng 124 triệu người.</li>
+
+<li>Tuổi thọ thuộc nhóm cao nhất thế giới.</li>
+
+<li>Nổi tiếng với tàu Shinkansen.</li>
+
+<li>Đất nước của hoa anh đào và công nghệ hiện đại.</li>
+
+<li>Nguồn tham khảo:
+Wikipedia, Japan National Tourism Organization (JNTO), Bộ Ngoại giao Nhật Bản.</li>
+
+</ul>
+
+</section>
+
+<footer>
+
+<h3>Website Giới Thiệu Quốc Gia Nhật Bản</h3>
+
+<p>Thiết kế phong cách Futuristic © 2026</p>
+
+</footer>
+
+<div class="popup" id="popup">
+
+<div class="popup-content">
+
+<span class="close" onclick="closePopup()">&times;</span>
+
+<h2>Xin chào!</h2>
+
+<p>
+
+Chào mừng bạn đến với website giới thiệu về Nhật Bản.
+
+Hãy cùng khám phá đất nước Mặt Trời Mọc với nền văn hóa lâu đời, công nghệ tiên tiến và thiên nhiên tuyệt đẹp.
+
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+window.onload=function(){
+
+setTimeout(openPopup,1000);
+
+}
+
+function openPopup(){
+
+document.getElementById("popup").style.display="flex";
+
+}
+
+function closePopup(){
+
+document.getElementById("popup").style.display="none";
+
+}
+
+</script>
+
+</body>
+</html>
